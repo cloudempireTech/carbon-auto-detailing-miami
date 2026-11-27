@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Mobile Detail | Carbon Auto Detailing Miami</title>
+  <meta name="description" content="Book Carbon Auto Detailing via WhatsApp with your vehicle size, ZIP code, and driveway access details across Miami and South Florida.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.jpg" alt="Carbon Auto Detailing emblem" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">Carbon Auto Detailing</span>
+          <span class="brand-sub">Miami &bull; South Florida Mobile</span>
+        </div>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Services</a>
+        <a href="booking.html" class="active">Book Mobile</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="social-circle-icons">
+          <a href="https://www.instagram.com/carbon_autodetailing/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://wa.me/17863168671" target="_blank" rel="noopener" class="social-circle" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg></a>
+        </div>
+        <a href="booking.html" class="btn-cta-pill">Book Wash &#8599;</a>
+        <button id="hamburgerBtn" class="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer">
+    <nav class="mobile-nav-list">
+      <a href="index.html"><span>Home</span><span>&#8594;</span></a>
+      <a href="packages.html"><span>Services &amp; Tiers</span><span>&#8594;</span></a>
+      <a href="booking.html" class="active"><span>Book Mobile Visit</span><span>&#8594;</span></a>
+      <a href="gallery.html"><span>Build Gallery</span><span>&#8594;</span></a>
+      <a href="contact.html"><span>South Florida Areas</span><span>&#8594;</span></a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="https://wa.me/17863168671" target="_blank" rel="noopener" class="btn-hero-primary">WhatsApp +1 (786) 316-8671</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-banner">
+      <div class="hero-badge"><span class="live-beacon"></span><span>Mobile Dispatch &bull; WhatsApp Booking</span></div>
+      <h1>Book Your Mobile Detail</h1>
+      <p>Share your vehicle size, South Florida ZIP code, and driveway access so we can confirm your exact arrival slot on WhatsApp.</p>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="contact-form-card glide-in">
+            <h2>Mobile Appointment Enquiry</h2>
+            <p class="section-desc">Pre-fills a clean booking brief straight to +1 (786) 316-8671.</p>
+
+            <form id="bookingWaForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="bkName">Your Name</label>
+                  <input id="bkName" type="text" placeholder="e.g. Carlos Mendez" required>
+                </div>
+                <div class="form-group">
+                  <label for="bkVehicle">Vehicle &amp; Size</label>
+                  <input id="bkVehicle" type="text" placeholder="e.g. Black BMW X5 (Midsize SUV)" required>
+                </div>
+                <div class="form-group">
+                  <label for="bkPackage">Service Package</label>
+                  <select id="bkPackage">
+                    <option value="Regular Wash">Regular Wash</option>
+                    <option value="Detailed Wash" selected>Detailed Wash</option>
+                    <option value="3-Step Ceramic Wash">3-Step Ceramic Wash (Up to 3 Months)</option>
+                    <option value="Fleet Deals (5+ Cars)">Fleet Deal Inquiry (5+ Cars)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="bkZip">City &amp; ZIP Code</label>
+                  <input id="bkZip" type="text" placeholder="e.g. Coral Gables 33134" required>
+                </div>
+                <div class="form-group full">
+                  <label for="bkAccess">Driveway &amp; Lot Access</label>
+                  <select id="bkAccess">
+                    <option value="Private Residential Driveway (Water + Power)">Private Residential Driveway (Water &amp; Power)</option>
+                    <option value="Private Driveway (Outdoor Tap Only)">Private Driveway (Outdoor Water Tap)</option>
+                    <option value="Condo / Apartment Lot (Manager Approved)">Condo / Apartment Garage (Management Approved)</option>
+                    <option value="Commercial / Office Parking Lot (Fleet 5+)">Commercial / Office Lot (5+ Vehicles)</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label>Requested Extras (Stocked on Request)</label>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.9rem; padding-top:0.35rem;">
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="addon" value="Headlight Restoration (Advance Notice)" style="width:auto;"> Headlight Restoration</label>
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="addon" value="Excessive Mud or Dirt Removal" style="width:auto;"> Excessive Mud / Dirt</label>
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="addon" value="Dog Hair Removal" style="width:auto;"> Dog Hair Removal</label>
+                  </div>
+                </div>
+                <div class="form-group full">
+                  <label for="bkDate">Preferred Day &amp; Window</label>
+                  <input id="bkDate" type="text" placeholder="e.g. Saturday morning after 9:00 AM">
+                </div>
+              </div>
+
+              <button type="submit" class="btn-form-submit">
+                <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg>
+                Send Booking on WhatsApp
+              </button>
+            </form>
+          </div>
+
+          <aside class="info-panel glide-in">
+            <img src="assets/images/ig_06.jpg" alt="Snow foam detail on sports coupe in Miami">
+            <div class="info-panel-body">
+              <h3>Before We Roll Out</h3>
+              <p style="font-size:0.9rem; color:#cbd5e1;">Including your ZIP code and driveway setup helps our mobile team quote accurately on first reply.</p>
+              <ul class="check-list" style="color:#f8fafc;">
+                <li style="color:#f8fafc;">Advance notice required for Headlight Restoration kits</li>
+                <li style="color:#f8fafc;">Fleet deals available for 5+ vehicles at one address</li>
+                <li style="color:#f8fafc;">Serving Miami &amp; South Florida neighborhoods</li>
+              </ul>
+              <a href="tel:+17863168671" class="btn-cta-pill" style="text-align:center;">Call +1 (786) 316-8671</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-link">
+          <img src="assets/images/logo.jpg" alt="Carbon Auto Detailing" class="brand-logo">
+          <div class="brand-text">
+            <span class="brand-name">Carbon Auto Detailing</span>
+            <span class="brand-sub">Miami &bull; South Florida</span>
+          </div>
+        </div>
+        <p>Direct WhatsApp dispatch for mobile detailing and ceramic protection.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html">Services</a></li>
+          <li><a href="booking.html">Book Mobile</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Direct</h4>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/17863168671" target="_blank" rel="noopener">+1 (786) 316-8671</a></li>
+          <li><a href="https://www.instagram.com/carbon_autodetailing/" target="_blank" rel="noopener">@carbon_autodetailing</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Carbon Auto Detailing</span>
+      <span>South Florida Mobile Service</span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/17863168671" target="_blank" rel="noopener" class="floating-wa-btn" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg></a>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
